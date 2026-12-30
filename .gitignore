@@ -1,5 +1,6 @@
 data
 mcp-auth-proxy
+release/
 
 CLAUDE.md
 GEMINI.md
